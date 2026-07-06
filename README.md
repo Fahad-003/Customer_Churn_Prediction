@@ -8,11 +8,7 @@ The project demonstrates the complete Machine Learning workflow including data p
 
 ## 🚀 Project Demo
 
-**Live Application:** *(Add your Streamlit deployment link here)*
-
-Example:
-
-https://customer-churn-prediction.streamlit.app
+**Live Application:** https://telco-customer-churn-predictorr.streamlit.app/
 
 ---
 
